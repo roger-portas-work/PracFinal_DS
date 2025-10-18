@@ -1,0 +1,7 @@
+En la reunió, se'ns va demanar que en l'apartat de cada classe, afegir més contingut 
+en els comentaris per poder obtenir més context sobre que fa cada clase i les seves
+responsabilitat. Els comentaris ja són clars i concís però és important que sigui
+entendible per a usuaris de nivell baix.
+
+Dit això, vam afegir més context al comentaris per assegurar-nos que tothom pugui entendre
+que fa cada classe, es a dir, les seves funcionalitats i responsabilitats
